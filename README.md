@@ -1,23 +1,16 @@
-# 📺 屏幕共享与拓展方案
+# CH9338 + FFmpeg：两台电脑的屏幕共享演示
 
-##  项目概述
+用 CH9338 连接两台电脑，配合 FFmpeg/FFplay 获取和显示画面。仓库包含 Visual Studio 示例；硬件接线和程序用法请按原教程配置。
 
-通过 **CH9338芯片** 搭配 **FFMPEG项目** 实现了两台电脑间的屏幕共享与拓展功能。
+**[接线和操作教程](https://blog.csdn.net/qq_43010294/article/details/148782905)** · **[原项目工具包](https://github.com/ZhiyuanYuanNJ/CH9338_FFMPEG_Screen/releases)**
 
----
+## 从哪里开始
 
-##  详细方案
+- **想用现成工具验证**：看原项目 Releases，按教程分别运行捕获端和播放端。开发前先确认接收端能显示画面。
+- **想改源码**：打开 [FFMPEG_CH9338.sln](FFMPEG_CH9338_Demo/FFMPEG_CH9338.sln)。示例在 [FFMPEG_CH9338_Demo](FFMPEG_CH9338_Demo)，FFmpeg 及 SDL3 相关目录也在其中。
+- **只想了解方案**：先看教程里的角色分工和硬件要求。本仓库没有单独的 Releases；上面的工具包链接指向原项目。
 
-完整技术方案介绍请访问：  
-🔗 [https://blog.csdn.net/qq_43010294/article/details/148782905](https://blog.csdn.net/qq_43010294/article/details/148782905)
+[许可证](LICENSE)
 
----
 
-##  程序下载
-
-[Release](https://github.com/ZhiyuanYuanNJ/CH9338_FFMPEG_Screen/releases)包含可直接使用的工具：
-
-ffmpeg.exe - 屏幕捕获与流媒体处理
-ffplay.exe - 实时流媒体播放器
-
-*> 💡 直接下载即可使用，无需额外编译*
+[更多 OpenChipLab 工具](https://github.com/OpenChipLab)
